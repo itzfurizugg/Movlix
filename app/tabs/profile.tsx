@@ -1,23 +1,23 @@
-import { StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { StyleSheet, TouchableOpacity, View } from 'react-native';
 import { Avatar } from 'react-native-paper';
-import { useRouter } from 'expo-router';
+import { StyledText as Text } from '../../components/StyledText';
 
 export default function ProfileScreen() {
   return (
     <View style={styles.container}>
-        <View style={styles.profileHeader}>
-            <Avatar.Image
-            size={120}
-            source={require('../../assets/images/F16.png')}
-            />
+      <View style={styles.profileHeader}>
+        <Avatar.Image
+          size={120}
+          source={require('../../assets/images/F16.png')}
+        />
 
-            <Text style={styles.name}>My Profile</Text>
-        </View>
-        <View>
-            <TouchableOpacity style={styles.logoutButton}>
-                <Text style={styles.logoutButtonText}>Logout</Text>
-            </TouchableOpacity>
-        </View>
+        <Text style={styles.name}>My Profile</Text>
+      </View>
+      <View>
+        <TouchableOpacity style={styles.logoutButton}>
+          <Text style={styles.logoutButtonText}>Logout</Text>
+        </TouchableOpacity>
+      </View>
     </View>
 
   );
@@ -55,6 +55,5 @@ const styles = StyleSheet.create({
     color: '#fff',
     fontSize: 16,
     fontWeight: 'bold',
-    fontFamily: 'DMSans_700Bold`',
   },
 });

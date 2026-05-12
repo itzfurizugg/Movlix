@@ -1,6 +1,7 @@
 import { router } from 'expo-router';
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, FlatList, Image, StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
+import { ActivityIndicator, FlatList, Image, StyleSheet, TextInput, TouchableOpacity, View } from 'react-native';
+import { StyledText as Text } from '../../components/StyledText';
 import { getMovies, Movie } from '../../services/movieService';
 
 export default function SearchScreen() {
@@ -109,7 +110,8 @@ const styles = StyleSheet.create({
         color: '#fff',
         paddingHorizontal: 16,
         paddingVertical: 12,
-        borderRadius: 12,
+        height: 48,
+        borderRadius: 20,
         marginBottom: 20,
     },
     center: {

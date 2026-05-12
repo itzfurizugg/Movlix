@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, FlatList, Image, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, FlatList, Image, StyleSheet, View } from 'react-native';
+import { StyledText as Text } from '../../components/StyledText';
 import { getMovies, Movie } from '../../services/movieService';
 
 export default function FavouriteScreen() {
@@ -27,6 +28,7 @@ export default function FavouriteScreen() {
 
     return (
         <View style={styles.container}>
+            <Text style={styles.headerTitle}>Favourite</Text>
             <FlatList
                 data={movies}
                 keyExtractor={(item) => item.id.toString()}
@@ -51,6 +53,14 @@ export default function FavouriteScreen() {
 
 const styles = StyleSheet.create({
     container: { flex: 1, backgroundColor: '#0f0f0f' },
+    headerTitle: {
+        fontSize: 24,
+        fontWeight: 'bold',
+        color: '#FF7F11',
+        marginLeft: 20,
+        marginBottom: 16,
+        marginTop: 16,
+    },
     movieCard: {
         flexDirection: 'row',
         margin: 8,
